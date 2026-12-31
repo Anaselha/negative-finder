@@ -1,0 +1,9 @@
+{
+  "name": "negative-finder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Find negative keywords in a Google Ads search terms report.",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
